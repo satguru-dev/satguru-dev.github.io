@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://satguru-dev.github.io/sitemap.xml
